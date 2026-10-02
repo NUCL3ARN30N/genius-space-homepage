@@ -14,7 +14,7 @@ const ALLOWED_REPOS = [
 'pi-steamlink-kiosk',
 'game-server-calculator',
 'BotBlock',
-'docker-twitch-drops-miner,
+'docker-twitch-drops-miner',
 ];
 
 // Display Settings
