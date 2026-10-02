@@ -10,9 +10,11 @@ const ALLOWED_REPOS = [
 'qr-genius',
 'image-converter',
 'PingPortTester',
-'insta-dl',
-'pdf-genius',
 'sitecheck',
+'pi-steamlink-kiosk',
+'game-server-calculator',
+'BotBlock',
+'docker-twitch-drops-miner,
 ];
 
 // Display Settings
