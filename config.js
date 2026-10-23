@@ -15,6 +15,7 @@ const ALLOWED_REPOS = [
 'game-server-calculator',
 'BotBlock',
 'docker-twitch-drops-miner',
+'trax',
 ];
 
 // Display Settings
