@@ -1,5 +1,5 @@
 // ===== Genius Space — Service Worker =====
-const CACHE_NAME = 'genius-space-v1';
+const CACHE_NAME = 'genius-space-v3';
 const urlsToCache = [
   '/',
   '/index.html',
