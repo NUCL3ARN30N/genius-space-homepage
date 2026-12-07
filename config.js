@@ -16,6 +16,7 @@ const ALLOWED_REPOS = [
 'BotBlock',
 'docker-twitch-drops-miner',
 'trax',
+'genius-librelinkup',
 ];
 
 // Display Settings
