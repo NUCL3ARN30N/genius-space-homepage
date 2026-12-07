@@ -1,12 +1,15 @@
 // ===== Genius Space — Service Worker =====
-const CACHE_NAME = 'genius-space-v3';
+const CACHE_NAME = 'genius-space-v4';
 const urlsToCache = [
   '/',
   '/index.html',
   '/style.css',
   '/app.js',
   '/config.js',
-  '/manifest.json'
+  '/manifest.json',
+  '/icon-192.svg',
+  '/icon-192.png',
+  '/favicon-48.png'
 ];
 
 // Install event - cache core assets
