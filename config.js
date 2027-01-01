@@ -17,6 +17,8 @@ const ALLOWED_REPOS = [
 'docker-twitch-drops-miner',
 'trax',
 'genius-librelinkup',
+'openinstreamtube',
+'extension-manager',
 ];
 
 // Display Settings
